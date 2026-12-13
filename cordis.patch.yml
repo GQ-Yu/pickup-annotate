@@ -1,0 +1,4 @@
+# pickup-annotate: 天宇对回答文本的标注（灰高亮 + 注N + 下轮注入）。
+- insert:
+    - id: pickup-annotate
+      name: 'pickup-annotate'

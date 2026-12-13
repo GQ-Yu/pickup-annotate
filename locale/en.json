@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Annotation",
+    "description": "Select any text in a message and choose Annotation in the selection toolbar: the text gets a soft highlight and a clickable note marker. Click the marker to expand the note, click its content to edit, delete it, or switch between one-shot and persistent. Unconsumed annotations are fed to the model as a user message in the next turn. Data stays local in ~/.dsh/annotations/, separated per session; markers hide while their message is scrolled out of view and come back when it returns."
+  }
+}
