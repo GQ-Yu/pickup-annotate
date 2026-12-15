@@ -1,6 +1,6 @@
 {
   "name": "pickup-annotate",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "description": "Annotate any selected text in a reply: highlights the original and adds a clickable note marker; annotations are fed to the model in the next turn.",
   "license": "MIT",
   "type": "module",
@@ -20,7 +20,7 @@
     "README.md"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.1"
+    "dsh": "^0.3.0-rc.2"
   },
   "dsh": {
     "bundle": {
